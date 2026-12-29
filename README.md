@@ -1,4 +1,4 @@
-⚽ Futbol Proqnozlari - 28.12.2026 23:45
+⚽ Futbol Proqnozlari - 29.12.2026 06:40
 Avtomatik yenilenir (her saat)
 
 Bugunku oyunlar:
@@ -7,4 +7,4 @@ Bugunku oyunlar:
 - **Man City vs Arsenal** -> Proqnoz: X2
 - **Qarabağ vs Neftçi** -> Proqnoz: 1
 
-Son yenilenme: 28.12.2026 23:45 Baki vaxti | Menbe: Keşdə saxlanılan
+Son yenilenme: 29.12.2026 06:40 Baki vaxti | Menbe: Keşdə saxlanılan
