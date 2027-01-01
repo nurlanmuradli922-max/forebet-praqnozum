@@ -1,4 +1,4 @@
-⚽ Futbol Proqnozlari - 01.01.2027 15:57
+⚽ Futbol Proqnozlari - 01.01.2027 23:20
 Avtomatik yenilenir (her saat)
 
 Bugunku oyunlar:
@@ -7,4 +7,4 @@ Bugunku oyunlar:
 - **Man City vs Arsenal** -> Proqnoz: X2
 - **Qarabağ vs Neftçi** -> Proqnoz: 1
 
-Son yenilenme: 01.01.2027 15:57 Baki vaxti | Menbe: Keşdə saxlanılan
+Son yenilenme: 01.01.2027 23:20 Baki vaxti | Menbe: Keşdə saxlanılan
